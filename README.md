@@ -5,7 +5,7 @@
 </a><br><br>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjE5cWNhZ2xsdXJ4a2p5b2p5ZGt3aHpyajNyM3F6MXl4OW83M2RmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iIqmM5tTjmpOB9mpbn/giphy.gif" height="970" width="300">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjE5cWNhZ2xsdXJ4a2p5b2p5ZGt3aHpyajNyM3F6MXl4OW83M2RmOSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iIqmM5tTjmpOB9mpbn/giphy.gif" height="300" width="970">
 </div>
 </br>
 </br>
